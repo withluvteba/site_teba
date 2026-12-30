@@ -19,7 +19,7 @@ function rProgresso() {
     </div>
   </div>`;
 
-    h += `<div class="area-switch" aria-label="Área de estudo">${Object.entries(AREAS).map(([id, label]) => `<button class="area-card${(window._area || 'mediciner') === id ? ' selected' : ''}" aria-pressed="${(window._area || 'mediciner') === id}" onclick="setProgressArea('${id}')"><span>${id === 'mediciner' ? '🩺' : '🎨'} ${label}</span><strong>${pfmt(S.sessions.filter(session => (sub(session.sId).area || 'mediciner') === id).reduce((sum, session) => sum + session.mins, 0))}</strong><small>no semestre</small></button>`).join('')}</div><p class="section-hint">${esc(S.name)} · ${AREAS[window._area || 'mediciner']}</p>`;
+    h += `<p class="section-hint">${esc(S.name)} · ${AREAS.mediciner}</p>`;
     h += `<div class="stats">
     <div class="stat"><div class="stat-n">${todayMins}</div><div class="stat-l">MIN HOJE</div></div>
     <div class="stat"><div class="stat-n">${weekMins}</div><div class="stat-l">MIN SEMANA</div></div>

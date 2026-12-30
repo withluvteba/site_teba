@@ -32,7 +32,7 @@ function createSemester() {
     DB.semesters.push(semester);
     switchSemester(semester.id);
     input.value = '';
-    document.querySelector('[data-t="materias"]').click();
+    document.querySelector('[data-t="progresso"]').click();
 }
 function renameSemester() {
     const input = document.getElementById('semester-rename');

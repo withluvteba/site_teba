@@ -5,8 +5,7 @@ Plano de estudos com semestres, matérias, semana editável e progresso por áre
 ## Como usar
 
 - **Meu semestre:** selecione uma etapa anterior ou clique em **Novo semestre**. Um semestre novo começa vazio; opcionalmente, reutilize apenas as matérias e a distribuição semanal da etapa atual. Tópicos, notas, tarefas, provas, dificuldades e sessões são independentes por semestre.
-- **Matérias:** adicione uma matéria, escolha **mediciner** ou **interior designer**, a cor e os dias de estudo. Abra a matéria para editar, adicionar tópicos ou retirar. Retirar preserva os registros e permite restaurar a matéria ao final da lista; ao restaurar, escolha seus dias novamente.
-- **Semana:** o botão **Editar** de cada dia permite marcar ou desmarcar matérias. Domingo também pode ter estudo. Desmarcar todas deixa o dia livre.
+- **Matérias:** adicione uma matéria, a cor e os dias de estudo. Abra a matéria para editar, adicionar tópicos ou retirar. Retirar preserva os registros e permite restaurar a matéria ao final da lista; ao restaurar, escolha seus dias novamente.
 - **Adicionar:** registre tópicos, tarefas, provas, sessões e dificuldades. Sessões aceitam uma data específica e podem ser editadas ou excluídas na Agenda.
 - **Progresso:** escolha a área. Os totais e os gráficos diário, semanal, mensal e histórico mostram apenas essa área no semestre selecionado. As sessões de matérias retiradas continuam contando no histórico.
 - **Exportar:** baixe todos os semestres em JSON, CSV ou Excel. O JSON contém o documento completo; o CSV reúne os registros numa tabela; o Excel organiza os tipos de registro em abas.

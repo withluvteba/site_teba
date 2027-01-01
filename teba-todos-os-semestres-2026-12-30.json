@@ -1,0 +1,1494 @@
+{
+  "schemaVersion": 2,
+  "activeSemesterId": "i1790167393549gwb",
+  "semesters": [
+    {
+      "id": "semestre-2026-2",
+      "name": "2026 · 1º semestre",
+      "subjects": [
+        {
+          "id": "s1",
+          "name": "Matemática",
+          "emoji": "📐",
+          "color": "#ca9fdd",
+          "area": "mediciner"
+        },
+        {
+          "id": "s2",
+          "name": "História",
+          "emoji": "🏛️",
+          "color": "#f5c5a3",
+          "area": "mediciner"
+        },
+        {
+          "id": "s3",
+          "name": "Biologia",
+          "emoji": "🧬",
+          "color": "#a9d8c1",
+          "area": "mediciner"
+        },
+        {
+          "id": "s4",
+          "name": "Português",
+          "emoji": "📝",
+          "color": "#f2a9cf",
+          "area": "mediciner"
+        },
+        {
+          "id": "s5",
+          "name": "Física",
+          "emoji": "⚡",
+          "color": "#bfd9ec",
+          "area": "mediciner"
+        },
+        {
+          "id": "s6",
+          "name": "Geografia",
+          "emoji": "🌎",
+          "color": "#a9d8c1",
+          "area": "mediciner"
+        },
+        {
+          "id": "s7",
+          "name": "Química",
+          "emoji": "🧪",
+          "color": "#f1e8ad",
+          "area": "mediciner"
+        },
+        {
+          "id": "s8",
+          "name": "Literatura",
+          "emoji": "📚",
+          "color": "#d8b6e6",
+          "area": "mediciner"
+        },
+        {
+          "id": "s9",
+          "name": "Redação",
+          "emoji": "✍️",
+          "color": "#e6a9b8",
+          "area": "mediciner"
+        },
+        {
+          "id": "s10",
+          "name": "Filosofia/Sociologia",
+          "emoji": "🤔",
+          "color": "#c9c0a3",
+          "area": "mediciner"
+        },
+        {
+          "id": "s11",
+          "name": "Inglês",
+          "emoji": "🌐",
+          "color": "#bfd9ec",
+          "area": "mediciner"
+        },
+        {
+          "id": "s12",
+          "name": "Academia Fut. Prof.",
+          "emoji": "🎓",
+          "color": "#f7b9d2",
+          "area": "interior"
+        },
+        {
+          "id": "s13",
+          "name": "Meios de Representação",
+          "emoji": "🎨",
+          "color": "#f5c5a3",
+          "area": "interior"
+        }
+      ],
+      "archivedSubjects": [
+        {
+          "id": "design-projetual",
+          "name": "Pensamento projetual e processo criativo",
+          "emoji": "💡",
+          "area": "interior",
+          "color": "#f2a9cf"
+        },
+        {
+          "id": "design-estetica",
+          "name": "Estética, linguagem e história das artes",
+          "emoji": "🏛️",
+          "area": "interior",
+          "color": "#ca9fdd"
+        },
+        {
+          "id": "design-expressao",
+          "name": "Expressão e linguagens visuais",
+          "emoji": "🎨",
+          "area": "interior",
+          "color": "#bfd9ec"
+        },
+        {
+          "id": "simulado",
+          "name": "Simulado",
+          "emoji": "📝",
+          "area": "mediciner",
+          "color": "#f7b9d2"
+        },
+        {
+          "id": "artes",
+          "name": "Artes",
+          "emoji": "🖌️",
+          "area": "interior",
+          "color": "#f1e8ad"
+        }
+      ],
+      "topics": [
+        {
+          "id": "t1",
+          "sId": "s1",
+          "name": "Progressão Geométrica (PG)",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t2",
+          "sId": "s1",
+          "name": "Geometria plana",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t3",
+          "sId": "s1",
+          "name": "Semelhança de triângulos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t4",
+          "sId": "s1",
+          "name": "Estatística",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t5",
+          "sId": "s1",
+          "name": "Análise combinatória e fatorial",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t6",
+          "sId": "s1",
+          "name": "Arranjo",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t7",
+          "sId": "s2",
+          "name": "Roma antiga",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t8",
+          "sId": "s2",
+          "name": "Brasil holandês",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t9",
+          "sId": "s2",
+          "name": "Roma antiga: república e império",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t10",
+          "sId": "s2",
+          "name": "Antiguidade: Império Romano",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t11",
+          "sId": "s2",
+          "name": "Brasil: Bandeirantes",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t12",
+          "sId": "s3",
+          "name": "Ácidos nucleicos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t13",
+          "sId": "s3",
+          "name": "Divisão celular",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t14",
+          "sId": "s3",
+          "name": "Ambientes de organismos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t15",
+          "sId": "s3",
+          "name": "Interações ecológicas, populações e comunidades",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t16",
+          "sId": "s4",
+          "name": "Uso dos porquês",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t17",
+          "sId": "s4",
+          "name": "Classes de palavras",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t18",
+          "sId": "s4",
+          "name": "Flexão de substantivos compostos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t19",
+          "sId": "s5",
+          "name": "Lançamento vertical",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t20",
+          "sId": "s5",
+          "name": "Lançamento horizontal e oblíquo",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t21",
+          "sId": "s5",
+          "name": "MCU (Movimento Circular Uniforme)",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t22",
+          "sId": "s5",
+          "name": "Ondulatória",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t23",
+          "sId": "s6",
+          "name": "Representações cartográficas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t24",
+          "sId": "s6",
+          "name": "Movimentos da terra",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t25",
+          "sId": "s6",
+          "name": "Teorias cartográficas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t26",
+          "sId": "s6",
+          "name": "Fusos horários",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t27",
+          "sId": "s6",
+          "name": "Estrutura ocupacional e setores da economia",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t28",
+          "sId": "s6",
+          "name": "Movimentos migratórios",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t29",
+          "sId": "s7",
+          "name": "Sistemas materiais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t30",
+          "sId": "s7",
+          "name": "Separação de misturas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t31",
+          "sId": "s7",
+          "name": "Tratamento da água e modelos atômicos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t32",
+          "sId": "s7",
+          "name": "Atomística",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t33",
+          "sId": "s7",
+          "name": "Tabela periódica",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t34",
+          "sId": "s7",
+          "name": "Ligações químicas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t35",
+          "sId": "s8",
+          "name": "Arcadismo",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t36",
+          "sId": "s8",
+          "name": "Romantismo",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t37",
+          "sId": "s9",
+          "name": "Aula introdutória",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t38",
+          "sId": "s9",
+          "name": "Proposta ENEM",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t39",
+          "sId": "s9",
+          "name": "Redação UFRGS",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t40",
+          "sId": "s9",
+          "name": "Estratégias de leitura da proposta ENEM",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t41",
+          "sId": "s9",
+          "name": "Estrutura da dissertação do ENEM",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t42",
+          "sId": "s9",
+          "name": "Proposta de intervenção",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t43",
+          "sId": "s9",
+          "name": "Redação UFRGS – conclusão",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t44",
+          "sId": "s9",
+          "name": "Redação ENEM – macroestrutura e microestrutura",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t45",
+          "sId": "s9",
+          "name": "Desenvolvimento da Redação ENEM",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t46",
+          "sId": "s10",
+          "name": "Filosofia na antiguidade",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t47",
+          "sId": "s11",
+          "name": "Reflexive pronouns",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t48",
+          "sId": "s11",
+          "name": "WH words interrogative",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t49",
+          "sId": "s11",
+          "name": "Interrogatives",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t50",
+          "sId": "s11",
+          "name": "Verbs fundamentals",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t51",
+          "sId": "s11",
+          "name": "Verb tenses",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t52",
+          "sId": "s11",
+          "name": "Past tenses",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t53",
+          "sId": "s12",
+          "name": "UA1: conceito, imersão, referências, ciência da felicidade",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t54",
+          "sId": "s12",
+          "name": "UA2: problematização, conceito, imersão, referências",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t55",
+          "sId": "s12",
+          "name": "UA3: problematização, conceito, imersão, referências, oportunidades disfarçadas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t56",
+          "sId": "s12",
+          "name": "UA4: problematização, conceito, imersão, referências",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t57",
+          "sId": "s12",
+          "name": "Avaliação processual (trilha dreamshaper)",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t58",
+          "sId": "s13",
+          "name": "Informações gerais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t59",
+          "sId": "s13",
+          "name": "Unidade 1",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t60",
+          "sId": "s13",
+          "name": "Unidade 2",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t61",
+          "sId": "s13",
+          "name": "Unidade 3",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t62",
+          "sId": "s13",
+          "name": "Unidade 4",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t63",
+          "sId": "s13",
+          "name": "Unidade 5",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t64",
+          "sId": "s13",
+          "name": "Unidade 6",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t65",
+          "sId": "s13",
+          "name": "Unidade 7",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t66",
+          "sId": "s13",
+          "name": "Unidade 8",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "t67",
+          "sId": "s13",
+          "name": "Avaliação A1",
+          "st": "pending",
+          "p": "month"
+        }
+      ],
+      "archivedTopics": [],
+      "weekly": {
+        "0": [],
+        "1": [
+          "s7",
+          "s1",
+          "s5",
+          "s4",
+          "s8"
+        ],
+        "2": [
+          "s4",
+          "s1",
+          "s5"
+        ],
+        "3": [
+          "s3",
+          "s2",
+          "s1",
+          "s9"
+        ],
+        "4": [
+          "s8",
+          "s7",
+          "s10",
+          "s2",
+          "s3"
+        ],
+        "5": [
+          "s6",
+          "s7",
+          "s3",
+          "s4",
+          "s5",
+          "s11"
+        ],
+        "6": []
+      },
+      "tasks": [],
+      "exams": [],
+      "sessions": [],
+      "notes": {},
+      "sc": "#f2a9cf",
+      "difSubjects": [],
+      "difEntries": []
+    },
+    {
+      "id": "i1790167393549gwb",
+      "name": "2026 · 2º semestre",
+      "subjects": [
+        {
+          "id": "s1",
+          "name": "Matemática",
+          "emoji": "📐",
+          "color": "#ca9fdd",
+          "area": "mediciner"
+        },
+        {
+          "id": "s2",
+          "name": "História",
+          "emoji": "🏛️",
+          "color": "#f5c5a3",
+          "area": "mediciner"
+        },
+        {
+          "id": "s3",
+          "name": "Biologia",
+          "emoji": "🧬",
+          "color": "#a9d8c1",
+          "area": "mediciner"
+        },
+        {
+          "id": "s4",
+          "name": "Português",
+          "emoji": "📝",
+          "color": "#f2a9cf",
+          "area": "mediciner"
+        },
+        {
+          "id": "s5",
+          "name": "Física",
+          "emoji": "⚡",
+          "color": "#bfd9ec",
+          "area": "mediciner"
+        },
+        {
+          "id": "s6",
+          "name": "Geografia",
+          "emoji": "🌎",
+          "color": "#a9d8c1",
+          "area": "mediciner"
+        },
+        {
+          "id": "s7",
+          "name": "Química",
+          "emoji": "🧪",
+          "color": "#f1e8ad",
+          "area": "mediciner"
+        },
+        {
+          "id": "s8",
+          "name": "Literatura",
+          "emoji": "📚",
+          "color": "#d8b6e6",
+          "area": "mediciner"
+        },
+        {
+          "id": "s9",
+          "name": "Redação",
+          "emoji": "✍️",
+          "color": "#e6a9b8",
+          "area": "mediciner"
+        },
+        {
+          "id": "s10",
+          "name": "Filosofia/Sociologia",
+          "emoji": "🤔",
+          "color": "#c9c0a3",
+          "area": "mediciner"
+        },
+        {
+          "id": "s11",
+          "name": "Inglês",
+          "emoji": "🌐",
+          "color": "#bfd9ec",
+          "area": "mediciner"
+        },
+        {
+          "id": "design-projetual",
+          "name": "Pensamento projetual e processo criativo",
+          "emoji": "💡",
+          "area": "interior",
+          "color": "#f2a9cf"
+        },
+        {
+          "id": "design-estetica",
+          "name": "Estética, linguagem e história das artes",
+          "emoji": "🏛️",
+          "area": "interior",
+          "color": "#ca9fdd"
+        },
+        {
+          "id": "design-expressao",
+          "name": "Expressão e linguagens visuais",
+          "emoji": "🎨",
+          "area": "interior",
+          "color": "#bfd9ec"
+        },
+        {
+          "id": "artes",
+          "name": "Artes",
+          "emoji": "🖌️",
+          "area": "mediciner",
+          "color": "#f1e8ad"
+        },
+        {
+          "id": "simulado",
+          "name": "VESTIBULARES",
+          "emoji": "📝",
+          "area": "mediciner",
+          "color": "#f1e8ad"
+        }
+      ],
+      "archivedSubjects": [
+        {
+          "id": "s13",
+          "name": "Meios de Representação",
+          "emoji": "🎨",
+          "color": "#f5c5a3",
+          "area": "interior"
+        },
+        {
+          "id": "s12",
+          "name": "Academia Fut. Prof.",
+          "emoji": "🎓",
+          "color": "#f7b9d2",
+          "area": "interior"
+        },
+        {
+          "id": "i1793981844713p6m",
+          "name": "VESTIBULAR",
+          "emoji": "📖",
+          "color": "#f1e8ad",
+          "area": "mediciner"
+        }
+      ],
+      "topics": [
+        {
+          "id": "i1790168010241jjj",
+          "sId": "design-projetual",
+          "name": "Métodos Projetuais e Criatividade",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790168046159bfv",
+          "sId": "design-projetual",
+          "name": "Gestão do design e Processos Criativos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790168070831kzd",
+          "sId": "design-projetual",
+          "name": "Pesquisa Visual e Organização do Pensamento em Design",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901680930298d9",
+          "sId": "design-projetual",
+          "name": "Design Sistêmico de Cenários",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790168104068rk9",
+          "sId": "design-projetual",
+          "name": "Desenvolvimento Iterativo de Soluções",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790168116684gjj",
+          "sId": "design-projetual",
+          "name": "Teste de Modelagem e Prototipagem para Validação",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901681267507j6",
+          "sId": "design-projetual",
+          "name": "Conceituação de Soluções em Design",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790168137904a0t",
+          "sId": "design-projetual",
+          "name": "Pensamento Projetual em Design",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173221379hui",
+          "sId": "design-expressao",
+          "name": "Fundamentos da Expressão Visual",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173233856wvv",
+          "sId": "design-expressao",
+          "name": "Técnicas de Construção de Imagens",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i179017324999120l",
+          "sId": "design-expressao",
+          "name": "Elementos e Linguagem Visual",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173263011wos",
+          "sId": "design-expressao",
+          "name": "Teorias da Percepção Visual",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173274514pyv",
+          "sId": "design-expressao",
+          "name": "Uso de Cor, Textura e Materiais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173286542nr1",
+          "sId": "design-expressao",
+          "name": "Representação do Corpo Humano",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901733064747yk",
+          "sId": "design-expressao",
+          "name": "Projetos Integrados em Contextos Culturais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790173319997ikr",
+          "sId": "design-expressao",
+          "name": "Modelagem e Prototipagem Tridimensional",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790174423779rt9",
+          "sId": "design-estetica",
+          "name": "Movimentos Artísticos Históricos",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901744582398qs",
+          "sId": "design-estetica",
+          "name": "Fundamentos de Estética",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901744818258nj",
+          "sId": "design-estetica",
+          "name": "Arte e Transformações Socioculturais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790174540005hvi",
+          "sId": "design-estetica",
+          "name": "Perspectivas Históricas e Culturais Globais",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790174571442fi5",
+          "sId": "design-estetica",
+          "name": "Influências Interculturais na Arte Brasileira",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790174599378f2d",
+          "sId": "design-estetica",
+          "name": "Interpretação de Obras Contemporâneas",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17901746301302wt",
+          "sId": "design-estetica",
+          "name": "Arte, Direitos Humanos e Representatividade",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i1790174664973pfm",
+          "sId": "design-estetica",
+          "name": "Análise Crítica e Contextualização Artísitca",
+          "st": "pending",
+          "p": "month"
+        },
+        {
+          "id": "i17907807409291u7",
+          "sId": "s2",
+          "name": "Pré-história + Antiguidade Oriental + Antiguidade Clássica",
+          "st": "pending",
+          "p": "week"
+        }
+      ],
+      "archivedTopics": [],
+      "weekly": {
+        "0": [
+          "design-projetual",
+          "design-estetica",
+          "design-expressao",
+          "artes",
+          "simulado"
+        ],
+        "1": [
+          "s7",
+          "s1",
+          "s5",
+          "s4",
+          "s8",
+          "s9"
+        ],
+        "2": [
+          "s4",
+          "s1",
+          "s5"
+        ],
+        "3": [
+          "s3",
+          "s2",
+          "s1",
+          "s9",
+          "s5",
+          "s8"
+        ],
+        "4": [
+          "s8",
+          "s7",
+          "s10",
+          "s2",
+          "s3"
+        ],
+        "5": [
+          "s6",
+          "s7",
+          "s3",
+          "s4",
+          "s11",
+          "artes"
+        ],
+        "6": [
+          "design-projetual",
+          "design-estetica",
+          "design-expressao",
+          "artes",
+          "simulado"
+        ]
+      },
+      "tasks": [
+        {
+          "id": "i1790253609579o0f",
+          "title": "Ler as informações gerais do curso",
+          "date": "2026-09-24",
+          "sId": "design-projetual",
+          "done": true
+        },
+        {
+          "id": "i1790253627516m45",
+          "title": "Ler as informações gerais do curso",
+          "date": "2026-09-24",
+          "sId": "design-estetica",
+          "done": true
+        },
+        {
+          "id": "i1790253641110jnz",
+          "title": "Ler as informações gerais do curso",
+          "date": "2026-09-24",
+          "sId": "design-expressao",
+          "done": true
+        },
+        {
+          "id": "i1797255632759iks",
+          "title": "Redação - tema 55",
+          "date": "2026-12-17",
+          "sId": "s9",
+          "done": true
+        },
+        {
+          "id": "i17972556580890pl",
+          "title": "Redação - tema 56",
+          "date": "2026-12-17",
+          "sId": "s9",
+          "done": true
+        },
+        {
+          "id": "i1797256113148nr6",
+          "title": "FÍSICA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s5",
+          "done": false
+        },
+        {
+          "id": "i1797256135433nrq",
+          "title": "QUÍMICA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s7",
+          "done": false
+        },
+        {
+          "id": "i1797256155048jul",
+          "title": "MATEMÁTICA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s1",
+          "done": false
+        },
+        {
+          "id": "i1797256180606boa",
+          "title": "FILO E SOCIOLOGIA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s10",
+          "done": false
+        },
+        {
+          "id": "i1797256200307106",
+          "title": "GEOGRAFIA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s6",
+          "done": false
+        },
+        {
+          "id": "i17972562223506za",
+          "title": "HISTÓRIA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s2",
+          "done": false
+        },
+        {
+          "id": "i1797256242142w4n",
+          "title": "BIOLOGIA - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s3",
+          "done": false
+        },
+        {
+          "id": "i1797256264784l2g",
+          "title": "INGLÊS - Questões UFSM 2025",
+          "date": "2026-12-20",
+          "sId": "s11",
+          "done": false
+        },
+        {
+          "id": "i1797256537955zn1",
+          "title": "Terminar o simulado de química ! UFSM 2027",
+          "date": "2026-12-18",
+          "sId": "s7",
+          "done": false
+        },
+        {
+          "id": "i1797256592446wfj",
+          "title": "Terminar revisão ufsm 1 - física",
+          "date": "2026-12-18",
+          "sId": "s5",
+          "done": false
+        },
+        {
+          "id": "i1797256654154i9b",
+          "title": "Terminar revisão física - ufsm 2026",
+          "date": "2026-12-25",
+          "sId": "s5",
+          "done": false
+        },
+        {
+          "id": "i1797256733292azp",
+          "title": "Terminar: raio-x ufsm história",
+          "date": "2026-12-20",
+          "sId": "s2",
+          "done": false
+        },
+        {
+          "id": "i1797256804013h4g",
+          "title": "Terminar: revisão ufsm 2 - física wesclei",
+          "date": "2026-12-18",
+          "sId": "s5",
+          "done": false
+        },
+        {
+          "id": "i1797256863945s5n",
+          "title": "Terminar: pré-prova ufsm de artes",
+          "date": "2026-12-27",
+          "sId": "artes",
+          "done": false
+        },
+        {
+          "id": "i17972573243776um",
+          "title": "Lista 6 ufsm - geografia",
+          "date": "2026-12-25",
+          "sId": "s6",
+          "done": true
+        },
+        {
+          "id": "i17972573525971ef",
+          "title": "Lista 5 ufsm - geografia",
+          "date": "2026-12-25",
+          "sId": "s6",
+          "done": false
+        },
+        {
+          "id": "i1797257383239zki",
+          "title": "Lista 4  ufsm - geografia",
+          "date": "2027-01-01",
+          "sId": "s6",
+          "done": false
+        },
+        {
+          "id": "i1797257396679jtp",
+          "title": "Lista 3 ufsm - geografia",
+          "date": "2027-01-01",
+          "sId": "s6",
+          "done": false
+        },
+        {
+          "id": "i1797257410932p56",
+          "title": "Lista 2 ufsm - geografia",
+          "date": "2027-01-08",
+          "sId": "s6",
+          "done": false
+        },
+        {
+          "id": "i1797257428044q80",
+          "title": "Lista 1 ufsm - geografia",
+          "date": "2027-01-08",
+          "sId": "s6",
+          "done": false
+        }
+      ],
+      "exams": [
+        {
+          "id": "i1790255091536la4",
+          "title": "VESTIBULAR DA UFRGS (port, ing, lit, geo, red)",
+          "subjectId": "simulado",
+          "date": "2026-11-29",
+          "done": true
+        },
+        {
+          "id": "i179025515178054l",
+          "title": "VESTIBULAR DA UFRGS (mat, fís, quí, bio, hist)",
+          "subjectId": "simulado",
+          "date": "2026-11-28",
+          "done": true
+        },
+        {
+          "id": "i1790255850853xfl",
+          "title": "ENEM (linguagens, humanas e redação)",
+          "subjectId": "simulado",
+          "date": "2026-11-08",
+          "done": true
+        },
+        {
+          "id": "i179060502855299w",
+          "title": "VESTIBULAR FURG",
+          "subjectId": "simulado",
+          "date": "2026-11-22",
+          "done": true
+        },
+        {
+          "id": "i1797255506368c4k",
+          "title": "P1 - UFSM",
+          "subjectId": "simulado",
+          "date": "2027-01-09",
+          "done": false
+        },
+        {
+          "id": "i1797255535186rwi",
+          "title": "P2 - UFSM",
+          "subjectId": "simulado",
+          "date": "2027-01-10",
+          "done": false
+        },
+        {
+          "id": "i1797255558594yy7",
+          "title": "P3 - UFSM",
+          "subjectId": "simulado",
+          "date": "2027-01-10",
+          "done": false
+        }
+      ],
+      "sessions": [
+        {
+          "id": "i1790857765102x1y",
+          "sId": "s2",
+          "mins": 20,
+          "notes": "Pré-história",
+          "date": "2026-10-01"
+        },
+        {
+          "id": "i17920084278308jx",
+          "sId": "design-estetica",
+          "mins": 25,
+          "notes": "Movimentos artísticos históricos",
+          "date": "2026-10-14"
+        },
+        {
+          "id": "i1792011788873yx7",
+          "sId": "s8",
+          "mins": 1,
+          "notes": "LO: Lupicínio Rodrigues - Seleta de Canções",
+          "date": "2026-10-14"
+        },
+        {
+          "id": "i1793981633738eke",
+          "sId": "s4",
+          "mins": 50,
+          "notes": "REVISÃO ENEM",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "i1793981679499fj5",
+          "sId": "s8",
+          "mins": 50,
+          "notes": "REVISÃO ENEM",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "i1793981787874gjh",
+          "sId": "s4",
+          "mins": 55,
+          "notes": "QUESTÕES ENEM",
+          "date": "2026-11-03"
+        },
+        {
+          "id": "i1793981955278lr6",
+          "sId": "s10",
+          "mins": 60,
+          "notes": "QUESTÕES ENEM",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "i1793982088055lkf",
+          "sId": "s4",
+          "mins": 45,
+          "notes": "GLOSSÁRIO",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "i1793982219362b5w",
+          "sId": "s10",
+          "mins": 45,
+          "notes": "MEMOREX",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "i17939822501130vy",
+          "sId": "s4",
+          "mins": 75,
+          "notes": "MEMOREX E RESUMO",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "i1793991998700lrm",
+          "sId": "s4",
+          "mins": 60,
+          "notes": "MEMOREX e resumo revisão do ENEM",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "i1794185430934rff",
+          "sId": "s2",
+          "mins": 108,
+          "notes": "REVISÃO ENEM",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "i17941854612674qr",
+          "sId": "s11",
+          "mins": 30,
+          "notes": "REVISÃO ENEM",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "i17941854860931vp",
+          "sId": "s8",
+          "mins": 45,
+          "notes": "REVISÃO ENEM",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "i1794185552998h50",
+          "sId": "simulado",
+          "mins": 370,
+          "notes": "ENEM DIA 1",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "i1794187055296ry1",
+          "sId": "s4",
+          "mins": 15,
+          "notes": "GLOSSÁRIO",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "i1794313113922b11",
+          "sId": "design-estetica",
+          "mins": 185,
+          "notes": "U1 até U3",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "i1796305699087jg8",
+          "sId": "s3",
+          "mins": 25,
+          "notes": "questões enem",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "i1796305792151my5",
+          "sId": "s5",
+          "mins": 145,
+          "notes": "correção do enem + mudanças de estado físico",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "i179630582616154d",
+          "sId": "s9",
+          "mins": 90,
+          "notes": "redação ufrgs",
+          "date": "2026-11-19"
+        },
+        {
+          "id": "i1796305903343tlw",
+          "sId": "s3",
+          "mins": 45,
+          "notes": "questões ufrgs",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "i1796305983339ug8",
+          "sId": "s8",
+          "mins": 160,
+          "notes": "leituras obrigatórias",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "i1796306047196cn5",
+          "sId": "s8",
+          "mins": 110,
+          "notes": "leituras obrigatórias",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "i1796315457387tew",
+          "sId": "s1",
+          "mins": 230,
+          "notes": "múltiplos e divisores",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "i1796405868468ztq",
+          "sId": "s1",
+          "mins": 50,
+          "notes": "operações com frações",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "i1796658063225bdy",
+          "sId": "s9",
+          "mins": 95,
+          "notes": "estrutura do artigo de opinião, braistorm sobre enamed e rascunho da introdução",
+          "date": "2026-12-07"
+        },
+        {
+          "id": "i179667474522268m",
+          "sId": "s9",
+          "mins": 75,
+          "notes": "redação ufsm: rascunho do desenvolvimento e conclusão",
+          "date": "2026-12-07"
+        },
+        {
+          "id": "i1797017701150gom",
+          "sId": "s4",
+          "mins": 20,
+          "notes": "questões da ufsm 2025",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "i1797017745905qss",
+          "sId": "s4",
+          "mins": 55,
+          "notes": "questões da ufsm 2025",
+          "date": "2026-12-08"
+        },
+        {
+          "id": "i1797017875557uct",
+          "sId": "s7",
+          "mins": 125,
+          "notes": "química: simulado ufsm 2027",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "i17970181030050yl",
+          "sId": "s8",
+          "mins": 50,
+          "notes": "questões ufsm 2025",
+          "date": "2026-12-10"
+        },
+        {
+          "id": "i1797018193928txx",
+          "sId": "artes",
+          "mins": 25,
+          "notes": "questões ufsm 2025",
+          "date": "2026-12-11"
+        },
+        {
+          "id": "i17974204781056rv",
+          "sId": "s9",
+          "mins": 85,
+          "notes": "carta aberta",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": {
+        "2026-12-14": ". Arquivo pro dolly\n. Lista de física\n. Redação - carta aberta (rascunho)\n. "
+      },
+      "sc": "#f1e8ad",
+      "difSubjects": [],
+      "difEntries": []
+    }
+  ]
+}

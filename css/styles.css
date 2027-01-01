@@ -1452,3 +1452,9 @@ details summary { cursor: pointer; font-size: 14px; }
     .brand .add-btn { margin-left: auto; }
     .week-heading-actions { gap: 6px; }
 }
+.semester-bar .btn {
+    flex: 0 0 auto;
+    min-height: 30px;
+    padding: 5px 10px;
+    font-size: 10px;
+}
